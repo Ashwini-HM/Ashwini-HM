@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a MCA Student<br>
+I am currently studying MCA. <br>
 
 
 ## 🌐 Socials:
